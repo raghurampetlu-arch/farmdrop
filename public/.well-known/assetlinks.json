@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.farmdrop_xi.twa",
+        "sha256_cert_fingerprints": ["63:87:2F:BE:56:70:11:62:BD:56:99:5E:A6:31:7D:FB:5B:BF:8E:85:E1:45:DA:91:5F:2E:B6:D7:96:C4:9D:87"]
+      }
+    }]

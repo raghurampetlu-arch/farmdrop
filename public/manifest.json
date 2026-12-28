@@ -1,0 +1,38 @@
+{
+  "name": "FarmDrop",
+  "short_name": "FarmDrop",
+  "description": "Direct village crop radar, daily farm-gate vs. mandi rates, and verified Kaulu Rythu support.",
+  "icons": [
+    {
+      "src": "/farmdrop-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/farmdrop-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/farmdrop-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/farmdrop-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#15803d",
+  "orientation": "portrait",
+  "categories": ["agriculture", "shopping", "productivity"]
+}
